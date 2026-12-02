@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order & Support | ZaykaExpress</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">ZaykaExpress</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="restaurants.html">Restaurants</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">Quick Order & Customer Support</h1>
+      <form class="form-box" action="#" method="post">
+        <div class="form-group">
+          <label for="cust-name">Full Name</label>
+          <input type="text" id="cust-name" placeholder="Enter your name" required />
+        </div>
+        <div class="form-group">
+          <label for="cust-phone">Mobile Number</label>
+          <input type="tel" id="cust-phone" placeholder="Enter 10-digit mobile number" required />
+        </div>
+        <div class="form-group">
+          <label for="dish-select">Select Dish / Query</label>
+          <select id="dish-select" required>
+            <option value="">Choose an option...</option>
+            <option>Paneer Tikka Pizza (₹249)</option>
+            <option>Hyderabadi Biryani (₹199)</option>
+            <option>Crispy Masala Dosa (₹130)</option>
+            <option>Bulk / Party Order Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="address">Delivery Address / Notes</label>
+          <textarea id="address" rows="3" placeholder="House/Hostel number, street, landmark..." required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width:100%;">Place Order / Submit</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 ZaykaExpress Food Delivery. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
